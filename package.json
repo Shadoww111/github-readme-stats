@@ -1,0 +1,22 @@
+{
+  "name": "github-readme-stats",
+  "version": "1.0.0",
+  "description": "Dynamically generated GitHub stats for your README",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node tests/test.js",
+    "dev": "vercel dev"
+  },
+  "keywords": [
+    "github",
+    "readme",
+    "stats",
+    "svg",
+    "cards"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  }
+}
